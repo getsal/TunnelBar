@@ -1,0 +1,9 @@
+.build/
+dist/
+.swiftpm/
+.DS_Store
+state/
+logs/
+CHAT_HANDOFF.md
+Vendor/tunnel-client/tunnel-client
+Vendor/tunnel-client/cloudflared
